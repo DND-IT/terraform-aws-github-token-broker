@@ -187,7 +187,7 @@ Each additional App gets its own KMS keys and alias (`alias/<name>-<key>`), and 
 
 ## Ownership
 
-`group:default/dai` (see [`catalog-info.yaml`](catalog-info.yaml)).
+Owned by the DAI team.
 
 ## Runbook
 
